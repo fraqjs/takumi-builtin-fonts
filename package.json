@@ -1,0 +1,19 @@
+{
+  "name": "@fraqjs/takumi-builtin-fonts",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Builtin fonts for Fraq takumi plugin",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "OFL-1.1",
+  "packageManager": "pnpm@11.7.0",
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.0",
+    "@types/node": "^24.13.2",
+    "typescript": "^6.0.3"
+  }
+}
